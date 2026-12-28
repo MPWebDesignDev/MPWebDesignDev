@@ -13,7 +13,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="studying-dark-mobile.svg">
   <source media="(max-width: 767px)" srcset="studying-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="studying-dark.svg">
-  <img src="studying-light.svg" width="100%" alt="What I&#x27;m studying right now. My degree, alongside specializations on Coursera. All in progress. B.Sc. in Computer Engineering: Iscte – University Institute of Lisbon. Amazon Junior Software Developer: Amazon. Secure Coding for Application Development: Edureka. AWS Cloud Practitioner Essentials: Amazon Web Services (AWS). AWS Cloud Solutions Architect: Amazon Web Services (AWS). Google IT Support: Google. Meta Marketing Science Certification Prep: Meta. IBM Data Science: IBM. Rust Programming: Duke University.">
+  <img src="studying-light.svg" width="100%" alt="What I&#x27;m studying right now. My degree, alongside specializations on Coursera. All in progress. B.Sc. in Computer Engineering: ISCTE – University Institute of Lisbon. Amazon Junior Software Developer: Amazon. Secure Coding for Application Development: Edureka. AWS Cloud Practitioner Essentials: Amazon Web Services (AWS). AWS Cloud Solutions Architect: Amazon Web Services (AWS). Google IT Support: Google. Meta Marketing Science Certification Prep: Meta. IBM Data Science: IBM. Rust Programming: Duke University.">
 </picture></p>
 
 <p align="center"><picture>
