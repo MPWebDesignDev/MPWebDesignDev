@@ -6,8 +6,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="about-dark-mobile.svg">
   <source media="(max-width: 767px)" srcset="about-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="about-dark.svg">
-  <img src="about-light.svg" width="100%" alt="Hi, I&#x27;m Miguel.<br> 
-    I build full-stack software and study Computer Engineering at Iscte, in Lisbon. Co-founder of ALINEA: websites, apps, SEO, AI SEO and Google Ads. Obsessed with clean architecture, aesthetic design, secure coding, cloud infrastructure, systems programming in Python and Rust, AI optimization and LLM research.">
+  <img src="about-light.svg" width="100%" alt="Hi, I&#x27;m Miguel.&#10;I build full-stack software and study Computer Engineering at Iscte, in Lisbon. Co-founder of ALINEA: websites, apps, SEO, AI SEO and Google Ads. Obsessed with clean architecture, aesthetic design, secure coding, cloud infrastructure, systems programming in Python and Rust, AI optimization and LLM research.">
 </picture></p>
 
 <p align="center"><picture>
