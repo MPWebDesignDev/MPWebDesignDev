@@ -1,64 +1,36 @@
-<p><a href="https://mpwebdesigndev.github.io/ALINEA/"><picture>
-  <source media="(max-width: 767px)" srcset="hero-mobile.svg">
-  <img src="hero.svg" width="100%" alt="ALINEA. Solving your problems one line at a time. I&#x27;m Miguel, a full-stack developer, Computer Engineering student at Iscte and co-founder of ALINEA.">
-</picture></a></p>
+<p align="center"><a href="https://aalinea.com/"><img src="hero.gif" width="100%" alt="The ALINEA logo folds into its A, bursts into stars and becomes the ALINEA homepage: Solving your problems one line at a time."></a></p>
 
-<p>
-  <a href="https://mpwebdesigndev.github.io/ALINEA/"><picture><source media="(prefers-color-scheme: dark)" srcset="button-visit-dark.svg"><img src="button-visit-light.svg" height="40" alt="Visit ALINEA"></picture></a>
-  <a href="mailto:mpwebdesign9@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="button-email-dark.svg"><img src="button-email-light.svg" height="40" alt="Email me"></picture></a>
-  <a href="https://github.com/MPWebDesignDev"><picture><source media="(prefers-color-scheme: dark)" srcset="button-github-dark.svg"><img src="button-github-light.svg" height="40" alt="GitHub"></picture></a>
-</p>
+<p align="center"><a href="https://aalinea.com/"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="button-visit-dark-mobile.svg"><source media="(max-width: 767px)" srcset="button-visit-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="button-visit-dark.svg"><img src="button-visit-light.svg" width="33.3%" alt="Visit ALINEA"></picture></a><a href="mailto:miguel@aalinea.com"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="button-email-dark-mobile.svg"><source media="(max-width: 767px)" srcset="button-email-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="button-email-dark.svg"><img src="button-email-light.svg" width="33.3%" alt="Email me"></picture></a><a href="https://github.com/MPWebDesignDev"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="button-github-dark-mobile.svg"><source media="(max-width: 767px)" srcset="button-github-light-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="button-github-dark.svg"><img src="button-github-light.svg" width="33.3%" alt="GitHub"></picture></a></p>
 
-<p><picture>
+<p align="center"><picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="about-dark-mobile.svg">
   <source media="(max-width: 767px)" srcset="about-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="about-dark.svg">
-  <img src="about-light.svg" width="100%" alt="Hi, I&#x27;m Miguel. I build full-stack software and study Computer Engineering at Iscte, in Lisbon. Co-founder of ALINEA: websites, apps, SEO, AI SEO and Google Ads. Obsessed with clean architecture, secure coding, cloud infrastructure, data science and systems programming in Rust.">
+  <img src="about-light.svg" width="100%" alt="Hi, I&#x27;m Miguel. I build full-stack software and study Computer Engineering at Iscte, in Lisbon. Co-founder of ALINEA: websites, apps, SEO, AI SEO and Google Ads. Obsessed with clean architecture, aesthetic design, secure coding, cloud infrastructure, systems programming in Python and Rust, AI optimization and LLM research.">
 </picture></p>
 
-<p><a href="https://mpwebdesigndev.github.io/ALINEA/ai-seo/"><picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="alinea-dark-mobile.svg">
-  <source media="(max-width: 767px)" srcset="alinea-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="alinea-dark.svg">
-  <img src="alinea-light.svg" width="100%" alt="When people ask AI, whose name do they hear? ALINEA helps businesses show up accurately when customers ask AI assistants for recommendations. We track and improve how ChatGPT, Gemini, Perplexity, Claude and Grok understand and recommend a business. Measure first: We ask all 5 AI assistants real customer questions, to see who gets recommended and which facts are wrong. Clear site facts: Services, areas, prices, hours and FAQs, written clearly for people and AI assistants. Structured business data: Name, address, contact, hours and profile links, aligned across the web. Consistency everywhere: Website, Google Maps, reviews, directories and local news, so every source agrees. Clean access: We verify that crawlers and assistants can get in, with zero hidden text or AI-only tricks. Monthly tracking: We re-run the prompts each month, archive the answers and measure real trends.">
-</picture></a></p>
-
-<details>
-<summary><b>What ALINEA promises, and what it doesn't</b></summary>
-<br>
-
-**We promise** a fixed price in writing, a reply within one working day, and archived AI answers you can verify yourself.
-
-**We don't promise** guaranteed AI recommendations, and we don't use hidden-text tricks aimed only at bots.
-
-Want to check your business? [See ALINEA AI SEO](https://mpwebdesigndev.github.io/ALINEA/ai-seo/).
-
-</details>
-
-<br>
-
-<p><picture>
+<p align="center"><picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="studying-dark-mobile.svg">
   <source media="(max-width: 767px)" srcset="studying-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="studying-dark.svg">
   <img src="studying-light.svg" width="100%" alt="What I&#x27;m studying right now. My degree, alongside specializations on Coursera. All in progress. B.Sc. in Computer Engineering: Iscte – University Institute of Lisbon. Amazon Junior Software Developer: Amazon. Secure Coding for Application Development: Edureka. AWS Cloud Practitioner Essentials: Amazon Web Services (AWS). AWS Cloud Solutions Architect: Amazon Web Services (AWS). Google IT Support: Google. Meta Marketing Science Certification Prep: Meta. IBM Data Science: IBM. Rust Programming: Duke University.">
 </picture></p>
 
-<p><picture>
+<p align="center"><picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="stack-dark-mobile.svg">
   <source media="(max-width: 767px)" srcset="stack-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg">
   <img src="stack-light.svg" width="100%" alt="What I build with: HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Python, Rust, Java, AWS, Docker, Git, GitHub, Linux, PostgreSQL.">
 </picture></p>
 
-<p><picture>
+<p align="center"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MPWebDesignDev&amp;hide_border=true&amp;border_radius=20&amp;card_width=700&amp;background=000000&amp;ring=ffffff&amp;fire=ffffff&amp;currStreakLabel=ffffff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;sideLabels=bdbdbd&amp;dates=bdbdbd&amp;stroke=333333">
   <img src="https://streak-stats.demolab.com?user=MPWebDesignDev&amp;hide_border=true&amp;border_radius=20&amp;card_width=700&amp;background=f5f5f5&amp;ring=0a0a0a&amp;fire=0a0a0a&amp;currStreakLabel=0a0a0a&amp;currStreakNum=0a0a0a&amp;sideNums=0a0a0a&amp;sideLabels=4a4a4a&amp;dates=4a4a4a&amp;stroke=c4c4c4" width="100%" alt="GitHub contribution streak">
 </picture></p>
 
-<p><a href="mailto:mpwebdesign9@gmail.com"><picture>
+<p align="center"><a href="mailto:miguel@aalinea.com"><picture>
   <source media="(max-width: 767px)" srcset="footer-mobile.svg">
-  <img src="footer.svg" width="100%" alt="Have a project? Write to me: mpwebdesign9@gmail.com. ALINEA.">
+  <img src="footer.svg" width="100%" alt="Have a project? Write to me: miguel@aalinea.com. ALINEA.">
 </picture></a></p>
 
 <p align="center">
